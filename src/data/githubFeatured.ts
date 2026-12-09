@@ -81,12 +81,12 @@ export const curatedFeaturedRepos: CuratedRepo[] = [
   },
   {
     id: "sanaa",
-    name: "Sanna-project",
-    repoSlug: "Sanna-project",
+    name: "sanaa-v2",
+    repoSlug: "sanaa-v2",
     title: "Sanaa",
     description:
       "Craftsmen booking platform connecting customers with skilled service providers (electricians, plumbers) featuring authentication, reviews, and service scheduling.",
-    html_url: "https://github.com/ahmedkamal-31/Sanna-project",
+    html_url: "https://github.com/ahmedkamal-31/sanaa-v2",
     primaryLanguage: "C#",
     languageColor: "#a855f7",
     technologies: ["React", "ASP.NET Core", "SQL Server", "REST API"],

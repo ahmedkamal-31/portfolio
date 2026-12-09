@@ -155,7 +155,7 @@ export const projects: Project[] = [
       "Chat",
       "Location",
     ],
-    github: "https://github.com/ahmedkamal-31/Sanna-project",
-    demo: "",
+    github: "https://github.com/ahmedkamal-31/sanaa-v2",
+    demo: "http://sanaaa.runasp.net/",
   },
 ];

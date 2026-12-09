@@ -3,6 +3,7 @@ import { FaGithub, FaLinkedin, FaEnvelope, FaFileDownload, FaArrowRight } from "
 import { SiDotnet, SiReact } from "react-icons/si";
 import { DiMsqlServer } from "react-icons/di";
 import profile from "../assets/images/profile.webp";
+import Magnetic from "./Magnetic";
 
 function Hero() {
   const shouldReduceMotion = useReducedMotion();
@@ -95,23 +96,27 @@ function Hero() {
               className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center lg:justify-start gap-3 sm:gap-4 mb-8 sm:mb-10 w-full"
             >
               {/* Dominant Primary Action */}
-              <a
-                href="#projects"
-                className="inline-flex items-center justify-center gap-2.5 px-6 py-3 sm:px-7 sm:py-3.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-semibold text-sm sm:text-base transition-all duration-200 shadow-xl shadow-blue-600/30 hover:shadow-blue-600/45 hover:-translate-y-0.5 ring-1 ring-blue-400/40 min-h-[44px]"
-              >
-                <span>View Projects</span>
-                <FaArrowRight size={13} />
-              </a>
+              <Magnetic className="w-full sm:w-auto">
+                <a
+                  href="#projects"
+                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-6 py-3 sm:px-7 sm:py-3.5 rounded-xl bg-blue-600 hover:bg-blue-500 active:scale-[0.98] text-white font-semibold text-sm sm:text-base transition-all duration-200 shadow-xl shadow-blue-600/30 hover:shadow-blue-600/45 hover:-translate-y-0.5 ring-1 ring-blue-400/40 min-h-[44px]"
+                >
+                  <span>View Projects</span>
+                  <FaArrowRight size={13} />
+                </a>
+              </Magnetic>
 
               {/* Clear Secondary Action */}
-              <a
-                href={cvUrl}
-                download
-                className="inline-flex items-center justify-center gap-2.5 px-5 py-3 sm:px-6 sm:py-3.5 rounded-xl bg-slate-900/90 hover:bg-slate-800 text-slate-200 border border-slate-700/80 hover:border-slate-500 font-semibold text-sm sm:text-base transition-all duration-200 shadow-sm hover:-translate-y-0.5 min-h-[44px]"
-              >
-                <FaFileDownload size={14} className="text-blue-400" />
-                <span>Download CV</span>
-              </a>
+              <Magnetic className="w-full sm:w-auto">
+                <a
+                  href={cvUrl}
+                  download
+                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-5 py-3 sm:px-6 sm:py-3.5 rounded-xl bg-slate-900/90 hover:bg-slate-800 active:scale-[0.98] text-slate-200 border border-slate-700/80 hover:border-slate-500 font-semibold text-sm sm:text-base transition-all duration-200 shadow-sm hover:-translate-y-0.5 min-h-[44px]"
+                >
+                  <FaFileDownload size={14} className="text-blue-400" />
+                  <span>Download CV</span>
+                </a>
+              </Magnetic>
 
               {/* Subtle Tertiary Action */}
               <a

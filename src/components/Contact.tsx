@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { motion, useReducedMotion } from "framer-motion";
 import { FaGithub, FaLinkedin, FaEnvelope, FaCopy, FaCheck, FaPaperPlane } from "react-icons/fa";
+import Magnetic from "./Magnetic";
 
 function Contact() {
   const shouldReduceMotion = useReducedMotion();
@@ -166,17 +167,19 @@ function Contact() {
             </p>
 
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3 sm:gap-4">
-              <a
-                href={`mailto:${emailAddress}`}
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-6 sm:px-8 py-3 sm:py-3.5 min-h-[44px] rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-semibold text-sm sm:text-base transition-all duration-200 shadow-xl shadow-blue-600/30 hover:shadow-blue-600/45 hover:-translate-y-0.5 ring-1 ring-blue-400/40"
-              >
-                <FaPaperPlane size={14} />
-                <span>Send Me an Email</span>
-              </a>
+              <Magnetic className="w-full sm:w-auto">
+                <a
+                  href={`mailto:${emailAddress}`}
+                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-6 sm:px-8 py-3 sm:py-3.5 min-h-[44px] rounded-xl bg-blue-600 hover:bg-blue-500 active:scale-[0.98] text-white font-semibold text-sm sm:text-base transition-all duration-200 shadow-xl shadow-blue-600/30 hover:shadow-blue-600/45 hover:-translate-y-0.5 ring-1 ring-blue-400/40"
+                >
+                  <FaPaperPlane size={14} />
+                  <span>Send Me an Email</span>
+                </a>
+              </Magnetic>
 
               <button
                 onClick={handleCopyEmail}
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 sm:px-6 py-3 sm:py-3.5 min-h-[44px] rounded-xl bg-slate-900/90 hover:bg-slate-800 text-slate-200 border border-slate-700 hover:border-slate-500 font-semibold text-xs sm:text-sm transition-all duration-200 shadow-sm cursor-pointer"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 sm:px-6 py-3 sm:py-3.5 min-h-[44px] rounded-xl bg-slate-900/90 hover:bg-slate-800 active:scale-[0.98] text-slate-200 border border-slate-700 hover:border-slate-500 font-semibold text-xs sm:text-sm transition-all duration-200 shadow-sm cursor-pointer"
               >
                 {copied ? (
                   <>
